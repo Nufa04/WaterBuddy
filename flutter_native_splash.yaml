@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#123B63"
+  image: assets/images/waterbuddy_logo.png
+
+  android: true
+  ios: false
+  web: false
+
+  android_12:
+    color: "#123B63"
+    icon_background_color: "#123B63"
